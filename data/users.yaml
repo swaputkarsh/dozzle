@@ -1,0 +1,6 @@
+users:
+  admin:
+    email:
+    name: admin
+    password: $2a$12$XtB3G7FrKghAJ1as0.RuM.7zROgrlMZyH29bieIQxfj8GOgs58.7O
+    filter:
